@@ -10,3 +10,12 @@ __pycache__/
 *.faiss
 *.pkl
 .DS_Store
+
+# Local configuration and generated files
+*.log
+*.db
+*.sqlite*
+*.pem
+*.key
+node_modules/
+.next/
