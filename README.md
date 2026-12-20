@@ -47,6 +47,14 @@ The old evaluation button used unrelated placeholder ground truths and was **not
 - Retrieved chunks are listed as sources, not verified claim-level citations.
 - This repository is not a production service.
 
+## Review guide — Search one uploaded document at a time
+
+Use one local session. Upload a sample PDF in Gradio, ask about one paragraph, then inspect the retrieved chunks.
+
+The process shares one in-memory FAISS index across sessions. Each upload replaces it. Avoid multi-user deployment. Retrieved text can reach the external model provider. Use public samples.
+
+**Next experiment** — Isolate the index per session and test two concurrent uploads.
+
 ## Author
 
 [Omar Elsayed](https://github.com/OmarElsayed09) · [Portfolio](https://omar-elsayed-portfolio.vercel.app/)
@@ -54,3 +62,5 @@ The old evaluation button used unrelated placeholder ground truths and was **not
 ## Screenshot
 
 ![Smart Document Assistant interface](docs/screenshot.png)
+
+Check the license terms for the code, datasets and models separately before redistribution.
