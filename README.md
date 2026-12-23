@@ -7,6 +7,14 @@ A Gradio application for asking grounded questions about uploaded PDF, TXT, DOCX
 
 > **Status: learning / portfolio prototype.** No production reliability or answer-quality guarantees are claimed. Outputs can be incorrect even with retrieval.
 
+## Project snapshot
+
+**Stack:** Python · LangChain · FAISS · Hugging Face embeddings · Groq · Gradio
+
+![Smart Document Assistant interface](docs/screenshot.png)
+
+This is the simplest document RAG project in my portfolio. For more advanced document-scoped hybrid retrieval, see [Omar's Library](https://github.com/OmarElsayed09/omars-library).
+
 ## How it works
 
 ```text
@@ -58,9 +66,5 @@ The process shares one in-memory FAISS index across sessions. Each upload replac
 ## Author
 
 [Omar Elsayed](https://github.com/OmarElsayed09) · [Portfolio](https://omar-elsayed-portfolio.vercel.app/)
-
-## Screenshot
-
-![Smart Document Assistant interface](docs/screenshot.png)
 
 Check the license terms for the code, datasets and models separately before redistribution.
